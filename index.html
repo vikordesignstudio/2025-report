@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Підсумки Року 2025 | Community Report</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a; /* Slate 900 */
+            color: #e2e8f0;
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #60a5fa, #c084fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #60a5fa;
+            box-shadow: 0 10px 30px -10px rgba(96, 165, 250, 0.3);
+        }
+
+        .stat-number {
+            font-variant-numeric: tabular-nums;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0f172a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #334155;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #475569;
+        }
+
+        .animate-fade-up {
+            animation: fadeUp 0.8s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        @keyframes fadeUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-center p-4 selection:bg-blue-500 selection:text-white">
+
+    <div class="max-w-5xl w-full space-y-12 py-12">
+        
+        <!-- Header Section -->
+        <header class="text-center space-y-4 animate-fade-up">
+            <div class="inline-block px-4 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-sm font-medium mb-4">
+                13.08.2025 — 30.12.2025
+            </div>
+            <h1 class="text-5xl md:text-7xl font-black tracking-tight text-white mb-2">
+                MY YEAR <span class="gradient-text">IN REVIEW</span>
+            </h1>
+            <p class="text-slate-400 text-lg max-w-2xl mx-auto">
+                Звіт про продуктивність, навчання та досягнення в спільноті.
+                <br> <span class="text-white font-semibold">100 днів фокусу, що змінили все.</span>
+            </p>
+        </header>
+
+        <!-- Main Stats Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 animate-fade-up delay-100">
+            <!-- Time Card -->
+            <div class="card p-8 rounded-2xl flex flex-col items-center justify-center text-center group">
+                <div class="w-16 h-16 bg-blue-500/10 rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                    <i class="fa-regular fa-clock text-3xl text-blue-400"></i>
+                </div>
+                <h3 class="text-5xl font-bold text-white mb-2 stat-number">700</h3>
+                <p class="text-slate-400 uppercase tracking-wider text-sm font-semibold">Годин в спільноті</p>
+                <div class="mt-4 text-xs text-slate-500 bg-slate-800 px-3 py-1 rounded-full">
+                    По 7 годин щодня (Пн-Пт)
+                </div>
+            </div>
+
+            <!-- Earnings Card -->
+            <div class="card p-8 rounded-2xl flex flex-col items-center justify-center text-center group border-green-500/20">
+                <div class="w-16 h-16 bg-green-500/10 rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                    <i class="fa-solid fa-hryvnia-sign text-3xl text-green-400"></i>
+                </div>
+                <h3 class="text-5xl font-bold text-white mb-2 stat-number">~120k</h3>
+                <p class="text-slate-400 uppercase tracking-wider text-sm font-semibold">Зароблено грн</p>
+                <div class="mt-4 text-xs text-green-400/60 bg-green-900/20 px-3 py-1 rounded-full">
+                    Комерційні проєкти
+                </div>
+            </div>
+
+            <!-- English Card -->
+            <div class="card p-8 rounded-2xl flex flex-col items-center justify-center text-center group">
+                <div class="w-16 h-16 bg-purple-500/10 rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                    <i class="fa-solid fa-language text-3xl text-purple-400"></i>
+                </div>
+                <h3 class="text-5xl font-bold text-white mb-2 stat-number">100+</h3>
+                <p class="text-slate-400 uppercase tracking-wider text-sm font-semibold">Годин Англійської</p>
+                <div class="mt-4 text-xs text-slate-500 bg-slate-800 px-3 py-1 rounded-full">
+                    Щодня мінімум 1 година
+                </div>
+            </div>
+        </div>
+
+        <!-- Personal Brand & Projects -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 animate-fade-up delay-200">
+            
+            <!-- Left Column: Behance & Socials -->
+            <div class="space-y-6">
+                <h2 class="text-2xl font-bold text-white flex items-center gap-2">
+                    <i class="fa-brands fa-behance text-blue-500"></i> Особистий Бренд
+                </h2>
+                
+                <div class="card p-6 rounded-2xl relative overflow-hidden">
+                    <div class="absolute top-0 right-0 p-4 opacity-10">
+                        <i class="fa-brands fa-behance text-9xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Behance Cases</h3>
+                    <ul class="space-y-3 relative z-10">
+                        <li class="flex items-center gap-3 text-slate-300">
+                            <i class="fa-solid fa-check-circle text-blue-400"></i> Кейс <strong>Noir</strong>
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-300">
+                            <i class="fa-solid fa-check-circle text-blue-400"></i> Кейс <strong>Petaloo</strong>
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-300">
+                            <i class="fa-solid fa-check-circle text-blue-400"></i> Кейс <strong>Umami</strong>
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-300">
+                            <i class="fa-solid fa-user-pen text-blue-400"></i> Оформлення профілю
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- TikTok Stats -->
+                <div class="card p-6 rounded-2xl border-t-4 border-t-pink-500">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-xl font-bold"><i class="fa-brands fa-tiktok text-pink-500 mr-2"></i>TikTok Прорив</h3>
+                        <span class="bg-pink-500/20 text-pink-300 text-xs px-2 py-1 rounded">Viral</span>
+                    </div>
+                    <div class="grid grid-cols-3 gap-4 text-center">
+                        <div>
+                            <div class="text-2xl font-bold text-white">1M+</div>
+                            <div class="text-xs text-slate-400">Переглядів</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-bold text-white">1.5k</div>
+                            <div class="text-xs text-slate-400">Підписників</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-bold text-white">25k</div>
+                            <div class="text-xs text-slate-400">Лайків</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Documents -->
+                <div class="flex gap-4">
+                    <div class="card flex-1 p-4 rounded-xl text-center">
+                        <i class="fa-brands fa-instagram text-2xl mb-2 text-pink-400"></i>
+                        <div class="text-sm font-medium">Instagram Pack</div>
+                    </div>
+                    <div class="card flex-1 p-4 rounded-xl text-center">
+                        <i class="fa-solid fa-file-pdf text-2xl mb-2 text-red-400"></i>
+                        <div class="text-sm font-medium">PDF Portfolio</div>
+                    </div>
+                    <div class="card flex-1 p-4 rounded-xl text-center">
+                        <i class="fa-solid fa-file-lines text-2xl mb-2 text-blue-400"></i>
+                        <div class="text-sm font-medium">CV / Resume</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Commercial & Job -->
+            <div class="space-y-6">
+                <h2 class="text-2xl font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-briefcase text-yellow-500"></i> Робота та Замовлення
+                </h2>
+
+                <!-- Main Job Success -->
+                <div class="card p-6 rounded-2xl bg-gradient-to-br from-slate-800 to-slate-900 border-yellow-500/30">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-12 h-12 rounded-full bg-yellow-500 flex items-center justify-center text-black font-bold text-xl">
+                            <i class="fa-solid fa-trophy"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-white">Знайдено Дистанційну Роботу</h3>
+                            <p class="text-sm text-yellow-400">Вже 1 місяць в команді</p>
+                        </div>
+                    </div>
+                    <p class="text-slate-400 text-sm mb-3">За перший місяць закрито:</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 rounded bg-slate-700 text-xs">Візуалізації</span>
+                        <span class="px-3 py-1 rounded bg-slate-700 text-xs">Figma Макети</span>
+                        <span class="px-3 py-1 rounded bg-slate-700 text-xs">SMM</span>
+                        <span class="px-3 py-1 rounded bg-slate-700 text-xs">Print</span>
+                    </div>
+                </div>
+
+                <!-- Commercial Projects List -->
+                <div class="card p-6 rounded-2xl">
+                    <h3 class="text-lg font-bold mb-4 text-slate-200">Масштабні комерційні проєкти</h3>
+                    <ul class="space-y-3 text-sm text-slate-400">
+                        <li class="flex items-start gap-3">
+                            <span class="mt-1 w-2 h-2 rounded-full bg-emerald-400 block"></span>
+                            <span>Дизайн каталогу продукції</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="mt-1 w-2 h-2 rounded-full bg-emerald-400 block"></span>
+                            <span>Розробка стенду для товарів</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="mt-1 w-2 h-2 rounded-full bg-emerald-400 block"></span>
+                            <span>Сайт фотокераміки</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="mt-1 w-2 h-2 rounded-full bg-emerald-400 block"></span>
+                            <span>Product Design: Серія упаковок</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="mt-1 w-2 h-2 rounded-full bg-emerald-400 block"></span>
+                            <span>Брендинг: Посуд, стакани, конверти</span>
+                        </li>
+                    </ul>
+                    <div class="mt-6 pt-4 border-t border-slate-700 flex justify-between items-center">
+                        <span class="text-slate-300 font-medium">Інші дрібні замовлення</span>
+                        <span class="text-xl font-bold text-white">+50 <span class="text-sm font-normal text-slate-500">проєктів</span></span>
+                    </div>
+                </div>
+
+                <!-- Platforms Tried -->
+                <div class="flex justify-between items-center gap-4 text-slate-500 text-sm px-2">
+                    <span>Спроби на:</span>
+                    <div class="flex gap-4 grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition-all">
+                        <span class="font-bold">UpWork</span>
+                        <span class="font-bold">Fiverr</span>
+                        <span class="font-bold">Work.ua</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Footer / Education -->
+        <div class="card p-8 rounded-2xl text-center animate-fade-up delay-300">
+            <h3 class="text-lg font-semibold text-white mb-2">Додатково пройдено</h3>
+            <div class="flex justify-center gap-4 mb-6">
+                <span class="px-4 py-2 rounded-lg bg-indigo-500/20 text-indigo-300 border border-indigo-500/30">
+                    <i class="fa-solid fa-film mr-2"></i>Курси Анімації
+                </span>
+                <span class="px-4 py-2 rounded-lg bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">
+                    <i class="fa-solid fa-desktop mr-2"></i>Вебдизайн
+                </span>
+            </div>
+            <p class="text-slate-400">
+                2025 рік став фундаментом. У 2026 тільки масштабування. 🚀
+            </p>
+        </div>
+
+    </div>
+
+</body>
+</html>
